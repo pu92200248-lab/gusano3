@@ -1,0 +1,29 @@
+{
+   "_comment": "itensamente",
+  "name": "snake-roguelike", 
+    "_comment1": "nombre corto debajo del icono",
+  "short_name": "snake",
+   "_comment2": "archivo que abre el juego",
+  "start_url": "snake-roguelike.html",
+    "_comment3": "sin barras de navegador",
+  "display": "fullscreen",
+    "_comment4": "color de fondo al iniciar",
+  "background_color": "#000000",
+    "_comment5": "color del sistema",
+  "theme_color": "#000000",
+    "_comment6": "orientación del juego",
+  "orientation": "landscape",
+  
+  "icons": [
+    {
+      "src": "192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
